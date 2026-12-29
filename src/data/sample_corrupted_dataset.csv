@@ -1,0 +1,31 @@
+student_id,age,gender,study_hours,attendance_pct,previous_score,internet_access,exam_date,city,remarks
+STU-1001,19,Male,4.5,92,78,Yes,2026-03-14,Mumbai,Prefers evening study sessions
+STU-1002,20,female,6,88,84,Y,14/03/2026,Bengaluru,Submitted assignment early
+STU-1003,18,MALE,-2.5,81,69,No,2026-03-14,Pune,Needs extra coffee before labs
+STU-1004,,Female,5,95,88,yes,03-15-2026,Delhi,Participates in coding club
+STU-1005,21,mAle,3.5,114,72,N,15 Mar 2026,Chennai,Commutes by metro daily
+STU-1006,22,Female,7,91,91,Yes,2026/03/15,Hyderabad,Neat handwritten notes
+STU-1007,19,male,2.5,74,64,no,2026-03-16,Kolkata,Borrowed scientific calculator
+STU-1008,20,FEMALE,5.5,86,80,Yes,16/03/2026,Jaipur,Sits in front row
+STU-1009,23,Male,-1.5,79,75,Y,03-17-2026,Ahmedabad,Enjoys group revision
+STU-1010,18,Female,6.5,119,82,Yes,17 Mar 2026,Mumbai,Attended workshop last week
+STU-1011,,male,4,83,71,No,2026-03-17,Pune,Plays chess during break
+STU-1012,21,FeMaLe,8,97,94,yes,2026/03/18,Bengaluru,Topped mock quiz
+STU-1013,20,Male,3,68,61,N,18/03/2026,Delhi,Prefers printed handouts
+STU-1014,19,Female,5.5,90,85,Yes,2026-03-18,Chennai,Always arrives 10 mins early
+STU-1015,22,MALE,4.5,108,77,no,03-19-2026,Hyderabad,Uses dark mode IDE
+STU-1016,20,female,6,89,83,Yes,19 Mar 2026,Kolkata,Asked insightful question
+STU-1017,18,Male,-4,76,67,Y,2026-03-19,Jaipur,Forgot pen once
+STU-1018,21,Female,7.5,93,89,Yes,2026/03/20,Mumbai,Volunteers for lab setup
+STU-1019,,mAle,3.5,71,66,No,20/03/2026,Ahmedabad,Reads sci-fi novels
+STU-1020,24,Female,5,84,79,yes,2026-03-20,Pune,Color-codes flashcards
+STU-1021,19,Male,4,80,74,N,03-21-2026,Bengaluru,Drinks green tea
+STU-1022,20,FEMALE,8.5,96,95,Yes,21 Mar 2026,Delhi,Mentors junior peers
+STU-1023,22,male,2,62,54,No,2026-03-21,Chennai,Prefers audio summaries
+STU-1024,19,Female,5,87,81,Y,22/03/2026,Hyderabad,Active on study forum
+STU-1025,21,Male,6.5,91,86,Yes,2026/03/22,Kolkata,Completed bonus exercises
+STU-1026,,female,4.5,82,76,no,2026-03-22,Jaipur,Likes whiteboard diagrams
+STU-1027,23,Male,3.5,77,70,Yes,03-23-2026,Mumbai,Uses Pomodoro timer
+STU-1028,18,Female,7,94,90,yes,23 Mar 2026,Pune,Maintains error log
+STU-1029,20,MALE,5.5,85,80,No,2026-03-23,Bengaluru,Prefers quiet library
+STU-1030,21,Female,6,89,87,Yes,24/03/2026,Delhi,Ready for final evaluation
