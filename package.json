@@ -11,6 +11,9 @@
     "preview": "vite preview",
     "test": "vitest run"
   },
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "dependencies": {
     "lucide-react": "^0.511.0",
     "react": "^19.1.0",

@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: dataset-disaster
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: VITE_PORTAL_MODE
+        value: portal
+      - key: VITE_PORTAL_API_BASE_URL
+        value: /api
+      - key: VITE_INITIAL_TOKENS
+        value: "5"
+      - key: VITE_TRAINING_TOKEN_COST
+        value: "1"
